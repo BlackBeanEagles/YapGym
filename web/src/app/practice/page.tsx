@@ -106,7 +106,7 @@ type FetchOpts = {
 // The resume FILE is deliberately not stored -- a File can't be serialised
 // and isn't needed once the backend has parsed it. `cleaned` (the parsed
 // skills/projects/experience) is what every later request actually uses.
-const DRAFT_KEY = "reflectai_interview_draft";
+const DRAFT_KEY = "yapgym_interview_draft";
 type Draft = {
   session: string;
   position: number;
@@ -115,7 +115,7 @@ type Draft = {
   evaluation?: EvaluateResponse;
 };
 
-const SESSION_KEY = "reflectinterview_session_v1";
+const SESSION_KEY = "yapgym_session_v1";
 
 type PersistedSession = {
   sessionId: string;
@@ -152,7 +152,7 @@ function AudioPreview({ blob }: { blob: Blob }) {
 }
 
 function InterviewSessionInner() {
-  usePageTitle("Interview practice — ReflectAI");
+  usePageTitle("Interview practice — YapGym");
   const { token, user, loading: authLoading } = useAuth();
   const workspace = useLearning()!;
   const { role, setRole, level, setLevel, jobDescription, setJobDescription } = workspace;

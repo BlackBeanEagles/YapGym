@@ -9,7 +9,7 @@ import { friendlyError, usePageTitle } from "@/lib/hooks";
 import { Alert, Card, PrimaryButton, TextField } from "@/components/ui";
 
 export default function LoginPage() {
-  usePageTitle("Log in — ReflectAI");
+  usePageTitle("Log in — YapGym");
   const { login } = useAuth();
   const router = useRouter();
   const [email, setEmail] = useState("");

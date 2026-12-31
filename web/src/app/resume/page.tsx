@@ -14,7 +14,7 @@ import type { CleanedResume, EvaluateResponse } from "@/lib/types";
 
 export default function ResumeAnalysisPage() {
   const workspace = useLearning()!;
-  usePageTitle("Resume Analysis — ReflectAI");
+  usePageTitle("Resume Analysis — YapGym");
   const [method, setMethod] = useState<"paste" | "upload">("paste");
   const [text, setText] = useState("");
   const [file, setFile] = useState<File | null>(null);

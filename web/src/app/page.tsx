@@ -100,8 +100,8 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
     <div className="landing">
       <header className="mast">
         <Brand />
-        <nav aria-label="About ReflectAI">
-          <a href="#why">Why ReflectAI</a>
+        <nav aria-label="About YapGym">
+          <a href="#why">Why YapGym</a>
           <a href="#how">How it works</a>
           <a href="#preview">Product tour</a>
           <a href="#faq">FAQ</a>
@@ -112,9 +112,9 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
         <div className="lead">
           <p className="kicker">AI interview practice</p>
           <h1>
-            Inside your
+            Train your
             <br />
-            interview <em>brain.</em>
+            interview <em>skills.</em>
           </h1>
           <p className="subtitle">
             Turn your résumé into a mock interview. Find recurring gaps, revise an answer and track how your
@@ -140,7 +140,7 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
       <SectionReveal>
         <section className="vision landing-row" id="why">
           <div>
-            <p className="kicker">Why we built ReflectAI</p>
+            <p className="kicker">Why we built YapGym</p>
             <h2>
               The problem isn’t a lack of preparation. <em>It’s a lack of understanding.</em>
             </h2>
@@ -151,7 +151,7 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
               about. What did you decide? What changed because of it?
             </p>
             <p>
-              We built ReflectAI so you can hear your answer the way someone else might. Spot a habit, try a
+              We built YapGym so you can hear your answer the way someone else might. Spot a habit, try a
               different explanation and see what got clearer.
             </p>
           </div>

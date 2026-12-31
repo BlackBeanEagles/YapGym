@@ -20,7 +20,7 @@ interface AuthContextValue {
 
 const AuthContext = createContext<AuthContextValue | null>(null);
 
-const STORAGE_KEY = "reflectinterview_auth";
+const STORAGE_KEY = "yapgym_auth";
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
@@ -87,13 +87,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }
 
   function logout() {
-    storage.remove("reflectinterview_session_v1");
+    storage.remove("yapgym_session_v1");
     try {
-      sessionStorage.removeItem("reflectai_interview_draft");
+      sessionStorage.removeItem("yapgym_interview_draft");
     } catch {
       /* blocked storage */
     }
-    if (user) storage.remove("reflectai_goal_" + user.id);
+    if (user) storage.remove("yapgym_goal_" + user.id);
     // Clear state first for the same reason: a throwing removeItem must
     // not be able to leave someone logged in after they asked to leave.
     setToken(null);

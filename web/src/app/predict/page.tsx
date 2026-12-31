@@ -13,7 +13,7 @@ import type { PredictedQuestionItem } from "@/lib/types";
 
 export default function PredictedQuestionsPage() {
   const workspace = useLearning()!;
-  usePageTitle("Predicted Questions — ReflectAI");
+  usePageTitle("Predicted Questions — YapGym");
   const { role, setRole } = workspace;
   const { jobDescription, setJobDescription } = workspace;
   const [method, setMethod] = useState<"paste" | "upload">("paste");

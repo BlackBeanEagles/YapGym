@@ -16,7 +16,7 @@ import type { ATSScoreResponse } from "@/lib/types";
 
 export default function AtsScorePage() {
   const workspace = useLearning()!;
-  usePageTitle("ATS Score — ReflectAI");
+  usePageTitle("ATS Score — YapGym");
   const { jobDescription, setJobDescription } = workspace;
   const [method, setMethod] = useState<"paste" | "upload">("paste");
   const [text, setText] = useState("");

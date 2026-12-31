@@ -1,10 +1,6 @@
-# ReflectAI — Inside Your Interview Brain
+# YapGym — AI Interview Practice
 
-**Hosted app (version may differ from this checkout)** [reflect-ai-inside-your-interview-br.vercel.app](https://reflect-ai-inside-your-interview-br.vercel.app) · **API:** [reflectinterview-api.onrender.com](https://reflectinterview-api.onrender.com/health)
-**Older Streamlit build** (still deployed, no longer developed): [reflectinterview.streamlit.app](https://reflectinterview.streamlit.app)
-**Repository:** [github.com/BlackBeanEagles/ReflectAI-Inside-Your-Interview-Brain](https://github.com/BlackBeanEagles/ReflectAI-Inside-Your-Interview-Brain)
-
-> Free-tier hosting note: the backend spins down after ~15 minutes idle and the frontend sleeps similarly — the first request after a quiet period can take 30–50 seconds to wake up. That's the hosting tier, not a bug.
+[Repository](https://github.com/BlackBeanEagles/YapGym) · [Deployment guide](DEPLOY.md)
 
 ---
 
@@ -95,7 +91,7 @@ See `.env.example` for every configurable variable (rate limits, upload caps, se
 
 ### 3. Run the backend and frontend
 
-Set NEXT_PUBLIC_API_BASE to http://127.0.0.1:8000 for the web process. Otherwise the existing browser client defaults to the hosted API. Run the commands in separate terminals.
+Set NEXT_PUBLIC_API_BASE to http://127.0.0.1:8000 for the web process. This is also the development default. Run the commands in separate terminals.
 
 ```bash
 uvicorn app.main:app --reload      # backend  — http://127.0.0.1:8000

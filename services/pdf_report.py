@@ -53,7 +53,7 @@ class _ReportPDF(FPDF):
     def header(self):
         self.set_font("Helvetica", "B", 16)
         self.set_text_color(*_DARK)
-        self.cell(self.epw, 10, "ReflectAI - Interview report", new_x="LMARGIN", new_y="NEXT")
+        self.cell(self.epw, 10, "YapGym - Interview report", new_x="LMARGIN", new_y="NEXT")
         self.set_draw_color(*_ACCENT)
         self.set_line_width(0.6)
         self.line(10, 20, 200, 20)

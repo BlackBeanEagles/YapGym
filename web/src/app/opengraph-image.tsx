@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { Mark } from "@/components/Brand";
 
-export const alt = "ReflectAI — Inside your interview brain.";
+export const alt = "YapGym — Train your interview skills.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -24,7 +24,7 @@ export default function Image() {
         <div style={{ display: "flex", width: 50, height: 50, marginRight: 14, color: "#7554a8" }}>
           <Mark />
         </div>
-        ReflectAI
+        YapGym
       </div>
       <div
         style={{
@@ -36,7 +36,7 @@ export default function Image() {
           lineHeight: 1.04,
         }}
       >
-        Inside your <span style={{ color: "#7554a8" }}>interview brain.</span>
+        Train your <span style={{ color: "#7554a8" }}>interview skills.</span>
       </div>
       <div style={{ display: "flex", fontSize: 32, marginTop: 66 }}>
         Practise an interview. Review your answers. Try again.

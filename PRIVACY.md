@@ -1,4 +1,4 @@
-# Data handling — ReflectAI
+# Data handling — YapGym
 
 This app can run in two modes, controlled by the `DATABASE_URL` environment
 variable on the backend.

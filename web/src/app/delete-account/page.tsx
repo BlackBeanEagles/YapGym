@@ -11,15 +11,15 @@ import { usePageTitle } from "@/lib/hooks";
 import { Card } from "@/components/ui";
 
 export default function DeleteAccountInfoPage() {
-  usePageTitle("Deleting your account — ReflectAI");
+  usePageTitle("Deleting your account — YapGym");
 
   return (
     <div className="ri-enter mx-auto max-w-2xl space-y-6">
       <div>
-        <p className="ri-eyebrow">ReflectAI</p>
+        <p className="ri-eyebrow">YapGym</p>
         <h1 className="ri-display mt-2 text-3xl">Deleting your account</h1>
         <p className="ri-prose mt-3 text-ri-text-mute">
-          You can delete your ReflectAI account and its data yourself, at any time, without
+          You can delete your YapGym account and its data yourself, at any time, without
           contacting anyone.
         </p>
       </div>

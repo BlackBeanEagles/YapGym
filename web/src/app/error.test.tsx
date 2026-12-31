@@ -38,7 +38,7 @@ describe("a stale-chunk error", () => {
   });
 
   it("does not reload again straight away -- no loop when the server is down", () => {
-    sessionStorage.setItem("reflectinterview_chunk_reload_at", String(Date.now()));
+    sessionStorage.setItem("yapgym_chunk_reload_at", String(Date.now()));
     render(<RouteError error={chunkError()} reset={() => {}} />);
     expect(reload).not.toHaveBeenCalled();
     expect(screen.getByText(/couldn't finish loading/i)).toBeInTheDocument();
@@ -46,7 +46,7 @@ describe("a stale-chunk error", () => {
 
   it("offers a real reload, not reset(), once it has given up", () => {
     // reset() re-renders with the same stale chunk map and cannot help.
-    sessionStorage.setItem("reflectinterview_chunk_reload_at", String(Date.now()));
+    sessionStorage.setItem("yapgym_chunk_reload_at", String(Date.now()));
     const reset = vi.fn();
     render(<RouteError error={chunkError()} reset={reset} />);
     screen.getByRole("button", { name: /reload/i }).click();
@@ -55,7 +55,7 @@ describe("a stale-chunk error", () => {
   });
 
   it("reloads again for a later deploy, once the window has passed", () => {
-    sessionStorage.setItem("reflectinterview_chunk_reload_at", String(Date.now() - 60_000));
+    sessionStorage.setItem("yapgym_chunk_reload_at", String(Date.now() - 60_000));
     render(<RouteError error={chunkError()} reset={() => {}} />);
     expect(reload).toHaveBeenCalledTimes(1);
   });

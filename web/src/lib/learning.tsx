@@ -16,7 +16,7 @@ export type Revision = {
 };
 function useWorkspace() {
   const { token, user } = useAuth();
-  const memoryKey = "reflectai_goal_" + (user?.id ?? "guest");
+  const memoryKey = "yapgym_goal_" + (user?.id ?? "guest");
   type Memory = { key: string; before: number; after: number; next: string };
   const [memory, setMemory] = useState<Memory | null>(null);
   const [memoryError, setMemoryError] = useState(false);

@@ -1,4 +1,4 @@
-# Deploying ReflectInterview for free
+# Deploying YapGym for free
 
 Two pieces, hosted separately, both on free tiers:
 
@@ -33,7 +33,7 @@ web host gives you the RAM/GPU an 8B Ollama model needs.
    - `GROQ_API_KEY` = *(your key from step 1 — this also powers voice input's
      speech-to-text, independent of which LLM_PROVIDER you pick)*
    - `ALLOWED_ORIGINS` = `http://localhost:8501` *(update after step 3 below)*
-5. Deploy. Render gives you a URL like `https://reflectinterview-api.onrender.com`.
+5. Deploy. Render gives you a URL like `https://your-api.onrender.com`.
 6. Confirm it's alive: open `https://<your-render-url>/health` — you should see
    `{"api":"ok","provider":"groq",...}`.
 
@@ -50,6 +50,7 @@ hosting, not a bug.
 3. Under **Environment Variables**, add:
    ```
    NEXT_PUBLIC_API_BASE = https://<your-render-url>
+   NEXT_PUBLIC_SITE_URL = https://<your-vercel-domain>
    ```
 4. Deploy. You'll get a URL like `https://your-app.vercel.app`.
 

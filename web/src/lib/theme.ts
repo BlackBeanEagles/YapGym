@@ -15,7 +15,7 @@ import { writeString } from "./safe-storage";
 
 export type Theme = "light" | "dark";
 
-const THEME_KEY = "reflectinterview_theme";
+const THEME_KEY = "yapgym_theme";
 
 // The server defaults to paper. An explicit dark preference takes effect before hydration.
 let current: Theme =

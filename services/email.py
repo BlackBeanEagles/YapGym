@@ -47,11 +47,11 @@ def send_password_reset_email(to_email: str, reset_link: str) -> bool:
         logger.warning("email: RESEND_API_KEY is not set — cannot send password reset email.")
         return False
 
-    subject = "Reset your ReflectAI password"
+    subject = "Reset your YapGym password"
     html = f"""
     <div style="font-family: sans-serif; max-width: 480px; margin: 0 auto;">
         <h2>Reset your password</h2>
-        <p>Someone requested a password reset for this email's ReflectAI account.
+        <p>Someone requested a password reset for this email's YapGym account.
         If this wasn't you, you can safely ignore this email.</p>
         <p><a href="{reset_link}" style="display:inline-block; background:#4f6ef7; color:#fff;
            padding:0.6rem 1.2rem; border-radius:6px; text-decoration:none;">Reset Password</a></p>
@@ -68,7 +68,7 @@ def send_password_reset_email(to_email: str, reset_link: str) -> bool:
                 "Content-Type": "application/json",
             },
             json={
-                "from": f"ReflectAI <{RESEND_FROM_EMAIL}>",
+                "from": f"YapGym <{RESEND_FROM_EMAIL}>",
                 "to": [to_email],
                 "subject": subject,
                 "html": html,

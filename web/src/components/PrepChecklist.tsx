@@ -17,7 +17,7 @@ import { useId, useState } from "react";
 import * as storage from "@/lib/safe-storage";
 import type { PredictedQuestionItem } from "@/lib/types";
 
-const KEY = "reflectinterview_prep_practised";
+const KEY = "yapgym_prep_practised";
 // Enough for months of use; stops the stored list growing forever.
 const MAX_REMEMBERED = 400;
 

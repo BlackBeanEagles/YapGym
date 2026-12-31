@@ -86,4 +86,4 @@ def test_export_includes_original_attempt_and_rubric():
     response = client.get(f"/session/{sid}/report/pdf")
     pdf = PdfReader(io.BytesIO(response.content))
     text = " ".join(page.extract_text() for page in pdf.pages)
-    assert "ReflectAI" in text and original["answer"] in text and "Depth" in text
+    assert "YapGym" in text and original["answer"] in text and "Depth" in text

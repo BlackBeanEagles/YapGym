@@ -53,7 +53,7 @@ async def lifespan(_app: FastAPI):
 
 app = FastAPI(
     lifespan=lifespan,
-    title="AI Interview Backend",
+    title="YapGym Interview API",
     description=(
         "Backend for the AI Interview Platform. "
         "Week 1: HR questions. Week 2: Resume parsing + technical questions. "

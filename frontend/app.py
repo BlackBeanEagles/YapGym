@@ -1,5 +1,5 @@
 """
-Streamlit frontend — ReflectInterview AI Mock Interview System.
+Streamlit frontend — YapGym AI Mock Interview System.
 Week 3 Complete — Days 1–7.
 
 Tabs:
@@ -28,7 +28,7 @@ from requests.adapters import HTTPAdapter
 # fail with "set_page_config() can only be called once ... and must be the
 # first Streamlit command". Order matters here.
 st.set_page_config(
-    page_title="ReflectInterview",
+    page_title="YapGym",
     page_icon="🎯",
     layout="centered",
     initial_sidebar_state="expanded",
@@ -562,7 +562,7 @@ if _reset_token:
 # ─── Sidebar — persistent brand, status, and session controls ────────────────
 with st.sidebar:
     st.markdown(
-        '<div class="ri-side-brand">🎯 ReflectInterview</div>'
+        '<div class="ri-side-brand">🎯 YapGym</div>'
         '<div class="ri-side-tag">AI mock interviews with adaptive difficulty '
         'and behavioural feedback.</div>',
         unsafe_allow_html=True,
@@ -573,18 +573,7 @@ with st.sidebar:
         unsafe_allow_html=True,
     )
 
-    # This build is no longer developed. It is a thin client over the same
-    # API as the web app, so everything the server does -- scoring, résumé
-    # parsing, report generation -- is identical and current. What it does
-    # not have is the newer interface and the account-deletion screen, and
-    # it will keep falling further behind. Saying so here is more honest
-    # than letting someone discover it by missing a feature.
-    st.info(
-        "This is the older build. The current app is at "
-        "[reflectinterview.vercel.app](https://reflectinterview.vercel.app) — "
-        "same account, same data.",
-        icon="↗",
-    )
+    st.info("This is the legacy YapGym client. Use the web app for the latest features.", icon="↗")
 
     # ── Account (optional — anonymous use works exactly the same without it) ──
     for _k, _v in {"auth_token": None, "auth_user": None}.items():
@@ -2447,4 +2436,4 @@ with tab_history:
 st.divider()
 _footer_health = _backend_health()
 _footer_model = (_footer_health or {}).get("model", "an LLM")
-st.caption(f"ReflectInterview · Adaptive multi-round interview + session report · Powered by {_footer_model}")
+st.caption(f"YapGym · Adaptive multi-round interview + session report · Powered by {_footer_model}")

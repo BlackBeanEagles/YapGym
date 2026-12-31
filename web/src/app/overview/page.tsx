@@ -14,7 +14,7 @@ import ReportView from "@/components/ReportView";
 import Retry, { Comparison } from "@/components/Retry";
 
 export default function Overview() {
-  usePageTitle("Overview — ReflectAI");
+  usePageTitle("Overview — YapGym");
   const { user, loading } = useAuth();
   const w = useLearning()!;
   const { reports, latest, focus, next, revision, profile, match } = w;

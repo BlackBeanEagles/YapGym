@@ -17,7 +17,7 @@ import RoundPath from "@/components/RoundPath";
 import ScoreTrendChart from "@/components/ScoreTrendChart";
 
 export default function HistoryPage() {
-  usePageTitle("History — ReflectAI");
+  usePageTitle("History — YapGym");
   const { user, token } = useAuth();
   const [history, setHistory] = useState<UserReportItem[] | null>(null);
   const [loading, setLoading] = useState(false);

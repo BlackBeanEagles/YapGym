@@ -28,7 +28,7 @@ const CHUNK_ERROR = /ChunkLoadError|Loading chunk|Failed to load chunk/i;
 // actually down. Allowing one automatic reload per window covers the
 // deploy case and gives up on the outage case, where the message below is
 // the honest outcome.
-const RELOAD_KEY = "reflectinterview_chunk_reload_at";
+const RELOAD_KEY = "yapgym_chunk_reload_at";
 const RELOAD_WINDOW_MS = 30_000;
 
 function shouldAutoReload(): boolean {

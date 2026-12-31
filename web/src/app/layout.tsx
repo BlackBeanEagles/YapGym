@@ -24,7 +24,7 @@ const serif = localFont({
   ],
   variable: "--font-editorial",
 });
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://reflect-ai-inside-your-interview-br.vercel.app";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
 const DESCRIPTION =
   "An adaptive AI mock interview built from your own resume: HR warm-up, technical questions drawn from your projects, and a stress round if your scores dip. Every answer scored, with specific feedback.";
@@ -34,18 +34,18 @@ export const metadata: Metadata = {
   // absolute URL. Without it the card silently ships a relative path, which
   // every scraper ignores -- so the link previews as a bare URL.
   metadataBase: new URL(SITE_URL),
-  title: "ReflectAI — Inside Your Interview Brain",
+  title: "YapGym — AI Interview Practice",
   description: DESCRIPTION,
   openGraph: {
     type: "website",
-    siteName: "ReflectAI",
+    siteName: "YapGym",
     url: SITE_URL,
-    title: "ReflectAI — Inside Your Interview Brain",
+    title: "YapGym — AI Interview Practice",
     description: DESCRIPTION,
   },
   icons: {
     icon: [
-      { url: "/reflect.svg", type: "image/svg+xml" },
+      { url: "/yapgym.svg", type: "image/svg+xml" },
       { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
       { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
@@ -53,14 +53,14 @@ export const metadata: Metadata = {
   },
   appleWebApp: {
     capable: true,
-    title: "ReflectAI",
+    title: "YapGym",
     // "default" keeps the iOS status bar legible against the light ground;
     // "black-translucent" would put dark text on the paper background.
     statusBarStyle: "default",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ReflectAI — Inside Your Interview Brain",
+    title: "YapGym — AI Interview Practice",
     description: DESCRIPTION,
   },
 };
@@ -87,7 +87,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "try{var t=localStorage.getItem('reflectinterview_theme');" +
+              "try{var t=localStorage.getItem('yapgym_theme');" +
               "if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}",
           }}
         />
