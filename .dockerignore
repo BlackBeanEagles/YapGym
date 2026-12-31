@@ -17,6 +17,7 @@ frontend/
 web/
 
 # Not needed at runtime.
+media/
 tests/
 README.md
 DEPLOY.md

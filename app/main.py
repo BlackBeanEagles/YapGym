@@ -178,6 +178,7 @@ def health():
     ready = llm.is_ready()
     return {
         "api": "ok",
+        "revision": os.getenv("RENDER_GIT_COMMIT", "")[:12] or None,
         "indexed_saves": True,
         "provider": llm.PROVIDER,
         "model": llm.MODEL,

@@ -4,6 +4,8 @@
 
 **Live demo · [yapgym.vercel.app](https://yapgym.vercel.app)**
 
+[Watch the 65-second demo](https://github.com/BlackBeanEagles/YapGym/raw/refs/heads/main/media/YapGym-Day-and-Night.mp4) | [Browse screenshots and videos](media/)
+
 [Start a mock interview](https://yapgym.vercel.app/practice) · [Check a job match](https://yapgym.vercel.app/ats) · [See the architecture](#architecture) · [Run locally](#run-locally)
 
 > **Trying it for the first time?** Choose a sample résumé and click **Start interview**. You can practice as a guest. The free Render backend may take about a minute to wake up after sitting idle.
